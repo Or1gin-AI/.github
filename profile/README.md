@@ -4,9 +4,9 @@
   <b>Pure by design, authentic by nature.</b><br><br>
   Seamless, fully managed access to the world’s most sophisticated AI.
   <br><br>
-  <a href="https://originai.io">Website</a> • 
-  <a href="https://waitlist.originai.io">Join Waitlist</a> • 
-  <a href="https://github.com/originai/client">Source Code</a>
+  <a href="https://www.originai.cc">Website</a> • 
+  <a href="https://wt.ls/origin-ai">Join Waitlist</a> • 
+  <a href="https://github.com/orgs/Or1gin-AI/repositories">Source Code</a>
 </p>
 
 ---
